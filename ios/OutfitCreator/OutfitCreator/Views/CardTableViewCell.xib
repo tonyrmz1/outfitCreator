@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="230" id="KGk-i7-Jjw" customClass="CardTableViewCell" customModule="OutfitCreator" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="230"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="393" height="230"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" restorationIdentifier="Content View Cell" id="E7g-Bt-MVD">
+                        <rect key="frame" x="10" y="10" width="373" height="210"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="square.and.arrow.up" catalog="system" id="Iq0-JW-vKY">
+                                <rect key="frame" x="10.000000000000114" y="32.917623188365283" width="140" height="143.00000000000006"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.0" green="0.56904578210000001" blue="0.57461684940000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="b9G-im-sAl">
+                                <rect key="frame" x="170" y="71.333333333333329" width="64" height="27.666666666666671"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="24"/>
+                                <color key="textColor" name="MainTextColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Brand" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2Z4-zU-j85">
+                                <rect key="frame" x="170" y="114.66666666666667" width="45.333333333333343" height="21.000000000000014"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" name="Secundario"/>
+                        <constraints>
+                            <constraint firstItem="2Z4-zU-j85" firstAttribute="centerY" secondItem="E7g-Bt-MVD" secondAttribute="centerY" constant="20" id="06f-Ea-iBJ"/>
+                            <constraint firstItem="b9G-im-sAl" firstAttribute="leading" secondItem="Iq0-JW-vKY" secondAttribute="trailing" constant="20" id="39N-93-L73"/>
+                            <constraint firstItem="b9G-im-sAl" firstAttribute="centerY" secondItem="E7g-Bt-MVD" secondAttribute="centerY" constant="-20" id="NR9-jU-nVe"/>
+                            <constraint firstItem="2Z4-zU-j85" firstAttribute="leading" secondItem="Iq0-JW-vKY" secondAttribute="trailing" constant="20" id="oax-RZ-6uw"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="E7g-Bt-MVD" secondAttribute="bottom" constant="10" id="9Wj-Ji-qRc"/>
+                    <constraint firstItem="E7g-Bt-MVD" firstAttribute="centerX" secondItem="H2p-sc-9uM" secondAttribute="centerX" id="Mak-Oc-Tt3"/>
+                    <constraint firstAttribute="trailing" secondItem="E7g-Bt-MVD" secondAttribute="trailing" constant="10" id="YxB-Dl-MEP"/>
+                    <constraint firstItem="E7g-Bt-MVD" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="eAx-F7-s6i"/>
+                    <constraint firstItem="E7g-Bt-MVD" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="oQE-jr-YxQ"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="ImageItem" destination="Iq0-JW-vKY" id="cit-sS-qgT"/>
+                <outlet property="brandLabel" destination="2Z4-zU-j85" id="eFZ-u0-pU0"/>
+                <outlet property="contentViewCell" destination="E7g-Bt-MVD" id="iNa-cy-EOw"/>
+                <outlet property="nameLabel" destination="b9G-im-sAl" id="fcg-3I-gTa"/>
+            </connections>
+            <point key="canvasLocation" x="-80.916030534351137" y="166.19718309859155"/>
+        </tableViewCell>
+        <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" id="xBC-De-N11">
+            <rect key="frame" x="0.0" y="0.0" width="20" height="20"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <point key="canvasLocation" x="-479" y="32"/>
+        </activityIndicatorView>
+    </objects>
+    <resources>
+        <image name="square.and.arrow.up" catalog="system" width="110" height="128"/>
+        <namedColor name="MainTextColor">
+            <color red="0.63099998235702515" green="0.55299997329711914" blue="0.42699998617172241" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Secundario">
+            <color red="0.93699997663497925" green="0.91399997472763062" blue="0.88999998569488525" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>
